@@ -50,7 +50,7 @@
         "productId": "14680350",
         "amount": 374,
         "offers": 1,
-        "checkedAt": "2026-12-04T04:10:23.530Z"
+        "checkedAt": "2026-12-05T11:50:30.739Z"
       },
       "createdAt": "2026-11-20T22:53:45.927Z"
     },
@@ -68,9 +68,9 @@
       "priceMax": 1250,
       "livePrice": {
         "productId": "20330614",
-        "amount": 974,
-        "offers": 5,
-        "checkedAt": "2026-12-04T04:10:23.530Z"
+        "amount": 777,
+        "offers": 7,
+        "checkedAt": "2026-12-05T11:50:30.739Z"
       },
       "createdAt": "2026-11-20T22:33:00.746Z"
     },
@@ -110,7 +110,7 @@
         "source": "store",
         "url": "https://www.ikea.com/no/no/p/nattjasmin-laken-fasongsydd-mork-gra-10442677/",
         "amount": 399,
-        "checkedAt": "2026-12-04T04:10:23.530Z"
+        "checkedAt": "2026-12-05T11:50:30.739Z"
       },
       "createdAt": "2026-11-20T22:14:17.753Z"
     },
@@ -129,8 +129,8 @@
       "livePrice": {
         "productId": "5899600",
         "amount": 2499,
-        "offers": 3,
-        "checkedAt": "2026-12-04T04:10:23.530Z"
+        "offers": 5,
+        "checkedAt": "2026-12-05T11:50:30.739Z"
       },
       "createdAt": "2026-11-20T22:20:20.826Z"
     }
