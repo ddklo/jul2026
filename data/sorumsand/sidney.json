@@ -16,7 +16,7 @@
         "productId": "12315576",
         "amount": 2106,
         "offers": 1,
-        "checkedAt": "2026-12-09T16:30:46.040Z"
+        "checkedAt": "2026-12-10T18:02:10.163Z"
       },
       "createdAt": "2026-11-20T17:02:59.579Z"
     },
@@ -36,7 +36,7 @@
         "productId": "12578120",
         "amount": 773,
         "offers": 4,
-        "checkedAt": "2026-12-09T16:30:46.040Z"
+        "checkedAt": "2026-12-10T18:02:10.163Z"
       },
       "createdAt": "2026-11-20T17:20:10.034Z"
     },
@@ -54,9 +54,9 @@
       "priceMax": 550,
       "livePrice": {
         "productId": "15883655",
-        "amount": 342,
-        "offers": 14,
-        "checkedAt": "2026-12-09T16:30:46.040Z"
+        "amount": 343,
+        "offers": 15,
+        "checkedAt": "2026-12-10T18:02:10.163Z"
       },
       "createdAt": "2026-11-20T17:23:35.681Z"
     },
@@ -75,8 +75,8 @@
       "livePrice": {
         "productId": "16561364",
         "amount": 482,
-        "offers": 12,
-        "checkedAt": "2026-12-09T16:30:46.040Z"
+        "offers": 11,
+        "checkedAt": "2026-12-10T18:02:10.163Z"
       },
       "createdAt": "2026-11-20T17:27:16.588Z"
     },
@@ -96,7 +96,7 @@
         "source": "store",
         "url": "https://sportoutlet.no/product/01k6a8e52q3qqft3wctntpjht7?c=3283",
         "amount": 100,
-        "checkedAt": "2026-12-09T16:30:46.040Z"
+        "checkedAt": "2026-12-10T18:02:10.163Z"
       },
       "createdAt": "2026-11-20T17:04:14.492Z"
     },
@@ -116,7 +116,7 @@
         "source": "store",
         "url": "https://www.ikea.com/no/no/p/sportslig-sengesett-fotballmonster-30491327/",
         "amount": 249,
-        "checkedAt": "2026-12-09T16:30:46.040Z"
+        "checkedAt": "2026-12-10T18:02:10.163Z"
       },
       "createdAt": "2026-11-20T17:15:09.168Z"
     },
@@ -136,7 +136,7 @@
         "source": "store",
         "url": "https://www.ikea.com/no/no/p/pelarboj-led-bordlampe-flerfarget-20401515/",
         "amount": 399,
-        "checkedAt": "2026-12-09T16:30:46.040Z"
+        "checkedAt": "2026-12-10T18:02:10.163Z"
       },
       "createdAt": "2026-11-20T17:17:36.636Z"
     },
@@ -156,7 +156,7 @@
         "productId": "16154111",
         "amount": 100,
         "offers": 9,
-        "checkedAt": "2026-12-09T16:30:46.040Z"
+        "checkedAt": "2026-12-10T18:02:10.163Z"
       },
       "createdAt": "2026-11-20T17:10:50.792Z"
     },
@@ -176,7 +176,7 @@
         "productId": "15852769",
         "amount": 162,
         "offers": 5,
-        "checkedAt": "2026-12-09T16:30:46.040Z"
+        "checkedAt": "2026-12-10T18:02:10.163Z"
       },
       "createdAt": "2026-11-20T17:13:05.813Z"
     },
