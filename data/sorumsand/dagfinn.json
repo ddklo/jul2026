@@ -13,9 +13,9 @@
       "priceMax": 1550,
       "livePrice": {
         "productId": "537780",
-        "amount": 1032,
+        "amount": 1020,
         "offers": 6,
-        "checkedAt": "2026-12-14T19:02:06.305Z"
+        "checkedAt": "2026-12-15T22:57:36.434Z"
       },
       "createdAt": "2026-11-19T22:28:29.581Z"
     },
@@ -34,7 +34,7 @@
         "productId": "18706564",
         "amount": 1199,
         "offers": 10,
-        "checkedAt": "2026-12-14T19:02:06.305Z"
+        "checkedAt": "2026-12-15T22:57:36.434Z"
       },
       "createdAt": "2026-11-19T22:42:12.386Z"
     },
@@ -54,7 +54,7 @@
         "productId": "11750545",
         "amount": 1043,
         "offers": 4,
-        "checkedAt": "2026-12-14T19:02:06.305Z"
+        "checkedAt": "2026-12-15T22:57:36.434Z"
       },
       "createdAt": "2026-11-20T13:51:27.790Z"
     },
@@ -71,8 +71,8 @@
       "livePrice": {
         "productId": "15876661",
         "amount": 1995,
-        "offers": 4,
-        "checkedAt": "2026-12-14T19:02:06.305Z"
+        "offers": 3,
+        "checkedAt": "2026-12-15T22:57:36.434Z"
       },
       "createdAt": "2026-11-21T17:56:46.593Z"
     },
@@ -92,7 +92,7 @@
         "productId": "13841794",
         "amount": 2190,
         "offers": 3,
-        "checkedAt": "2026-12-14T19:02:06.305Z"
+        "checkedAt": "2026-12-15T22:57:36.434Z"
       },
       "createdAt": "2026-11-21T09:32:55.018Z"
     },
@@ -108,9 +108,9 @@
       "priceMax": 1250,
       "livePrice": {
         "productId": "13866739",
-        "amount": 798,
-        "offers": 7,
-        "checkedAt": "2026-12-14T19:02:06.305Z"
+        "amount": 799,
+        "offers": 8,
+        "checkedAt": "2026-12-15T22:57:36.434Z"
       },
       "createdAt": "2026-11-21T17:44:07.810Z"
     }
