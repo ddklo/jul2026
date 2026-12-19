@@ -30,7 +30,7 @@
         "productId": "13998527",
         "amount": 1427,
         "offers": 2,
-        "checkedAt": "2026-12-18T09:29:02.311Z"
+        "checkedAt": "2026-12-19T09:06:05.824Z"
       },
       "createdAt": "2026-11-19T22:46:25.093Z"
     },
@@ -48,9 +48,9 @@
       "priceMax": 1100,
       "livePrice": {
         "productId": "13023597",
-        "amount": 680,
-        "offers": 17,
-        "checkedAt": "2026-12-18T09:29:02.311Z"
+        "amount": 672,
+        "offers": 16,
+        "checkedAt": "2026-12-19T09:06:05.824Z"
       },
       "createdAt": "2026-11-19T22:46:25.093Z"
     },
@@ -70,7 +70,7 @@
         "source": "store",
         "url": "https://lekekassen.no/handholdt-digitalt-mikroskop-for-barn",
         "amount": 347,
-        "checkedAt": "2026-12-18T09:29:02.311Z"
+        "checkedAt": "2026-12-19T09:06:05.824Z"
       },
       "createdAt": "2026-11-19T22:46:25.093Z"
     }
