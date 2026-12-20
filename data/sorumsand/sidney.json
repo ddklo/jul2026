@@ -16,7 +16,7 @@
         "productId": "12315576",
         "amount": 2106,
         "offers": 1,
-        "checkedAt": "2026-12-19T09:06:05.824Z"
+        "checkedAt": "2026-12-20T09:16:04.073Z"
       },
       "createdAt": "2026-11-20T17:02:59.579Z"
     },
@@ -54,9 +54,9 @@
       "priceMax": 550,
       "livePrice": {
         "productId": "15883655",
-        "amount": 357,
+        "amount": 342,
         "offers": 13,
-        "checkedAt": "2026-12-19T09:06:05.824Z"
+        "checkedAt": "2026-12-20T09:16:04.073Z"
       },
       "createdAt": "2026-11-20T17:23:35.681Z"
     },
@@ -74,9 +74,9 @@
       "priceMax": 700,
       "livePrice": {
         "productId": "16561364",
-        "amount": 547,
+        "amount": 526,
         "offers": 12,
-        "checkedAt": "2026-12-19T09:06:05.824Z"
+        "checkedAt": "2026-12-20T09:16:04.073Z"
       },
       "createdAt": "2026-11-20T17:27:16.588Z"
     },
@@ -96,7 +96,7 @@
         "source": "store",
         "url": "https://sportoutlet.no/product/01k6a8e52q3qqft3wctntpjht7?c=3283",
         "amount": 100,
-        "checkedAt": "2026-12-19T09:06:05.824Z"
+        "checkedAt": "2026-12-20T09:16:04.073Z"
       },
       "createdAt": "2026-11-20T17:04:14.492Z"
     },
@@ -116,7 +116,7 @@
         "source": "store",
         "url": "https://www.ikea.com/no/no/p/sportslig-sengesett-fotballmonster-30491327/",
         "amount": 249,
-        "checkedAt": "2026-12-19T09:06:05.824Z"
+        "checkedAt": "2026-12-20T09:16:04.073Z"
       },
       "createdAt": "2026-11-20T17:15:09.168Z"
     },
@@ -136,7 +136,7 @@
         "source": "store",
         "url": "https://www.ikea.com/no/no/p/pelarboj-led-bordlampe-flerfarget-20401515/",
         "amount": 399,
-        "checkedAt": "2026-12-19T09:06:05.824Z"
+        "checkedAt": "2026-12-20T09:16:04.073Z"
       },
       "createdAt": "2026-11-20T17:17:36.636Z"
     },
@@ -156,7 +156,7 @@
         "productId": "16154111",
         "amount": 100,
         "offers": 9,
-        "checkedAt": "2026-12-19T09:06:05.824Z"
+        "checkedAt": "2026-12-20T09:16:04.073Z"
       },
       "createdAt": "2026-11-20T17:10:50.792Z"
     },
@@ -175,8 +175,8 @@
       "livePrice": {
         "productId": "15852769",
         "amount": 182,
-        "offers": 4,
-        "checkedAt": "2026-12-19T09:06:05.824Z"
+        "offers": 3,
+        "checkedAt": "2026-12-20T09:16:04.073Z"
       },
       "createdAt": "2026-11-20T17:13:05.813Z"
     },
